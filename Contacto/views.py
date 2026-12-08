@@ -12,6 +12,7 @@ from django.http import HttpResponse
 from reportlab.pdfgen import canvas
 from reportlab.lib.pagesizes import letter, landscape
 
+
 @login_required
 def create_contacto(request):
     if request.method == 'POST':
