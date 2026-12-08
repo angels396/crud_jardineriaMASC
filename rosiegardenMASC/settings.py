@@ -28,7 +28,7 @@ SECRET_KEY = 'django-insecure-f$4&9urm(*fkkg@8t7offgjqgo&=!35k#xhfaf2gs7yvbfc=$3
 DEBUG = False
 
 
-
+ALLOWED_HOSTS = ['*']
 # Application definition
 
 INSTALLED_APPS = [
