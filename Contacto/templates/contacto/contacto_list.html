@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Contacto MASC</title>
+        <style>
+            a { color: blue; }
+        </style>
+    </head>
+    <body>
+        <div class="container">
+            {% if user.is_authenticated %}
+                <a href="{% url 'logout' %}">Cerrar sesión</a>
+            {% else %}
+                <a href="{% url 'login' %}">Iniciar sesión</a>
+            {% endif %}
+
+            <h1>Lista de Contacto</h1>
+
+            <form method="get">
+                <input type="text" name="q" placeholder="Buscar Contacto">
+                <button type="submit">Buscar</button>
+            </form>
+
+            <table border="1">
+                <thead>
+                    <tr>
+                        <th>nombre</th>
+                        <th>apellidos</th>
+                        <th>fecha_nac</th>
+                        {% if user.is_authenticated %}
+                            <th colspan="2">Opciones</th>
+                        {% endif %}
+                    </tr>
+                </thead>
+                <tbody>
+                    {% for contacto in contactos %}
+                    <tr>
+                        <td>{{ contacto.nombre}} </td>
+                        <td>{{contacto.apellidos}} </td>
+                        <td>{{contacto.fecha_nac}}</td>
+                        {% if user.is_authenticated %}
+                            <td><a href="{% url 'update_contacto' contacto.pk %}">Editar</a></td>
+                            <td><a href="{% url 'delete_contacto' contacto.pk %}">Eliminar</a></td>
+                        {% endif %}
+                    </tr>
+                    {% endfor %}
+                </tbody>
+            </table>
+
+            <a href="{% url 'generar_pdf_contacto' %}?q={{ request.GET.q }}">Generar PDF</a>
+
+            {% if user.is_authenticated %}
+                <a href="{% url 'create_contacto' %}">Agregar contacto</a>
+            {% endif %}
+        </div>
+    </body>
+</html>
