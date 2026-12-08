@@ -102,6 +102,9 @@ def logout_view(request):
     logout(request)
     return redirect('login')
 
+def index (request):
+    return render (request, "contacto/index.html")
+
 def register(request):
     if request.method == 'POST':
         form = RegistroForm(request.POST)

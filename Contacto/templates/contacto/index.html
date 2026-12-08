@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Jardineria: Quien planta un jardin, planta su felicidad</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="estilos.css">
+    <link rel="stylesheet" href="boxicons.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css">
+</head>
+
+<body>
+    <header>
+        <a href="#" class="logo">Rosie Garden</a>
+        <div class="menu">
+            <a href="#home">Inicio</a>
+            <a href="#Jardineria">Jardineria</a>
+            <a href="#Plantas">Plantas</a>
+            <a href="#Carrito">Carrito</a>
+            <a href="#contacto" class="contacto">Contacto</a>
+        </div>
+        <div class="menu2">
+            <a href="#"><i class='bx bxl-instagram-alt'></i></a>
+            <a href="#"><i class='bx bxl-facebook-square'></i></a>
+            <div class="bx bx-menu" id="menu-icon"></div>
+        </div>
+    </header>
+
+    <section class="hero" id="home">
+        <div class="hero-text">
+            <h5 id="typed"></h5>
+            <h1> viene de tus amapolas </h1>
+            <p> Si tu jardin esta bien, tu vida sera feliz<br> Solo dos cosas son sempiterno la vida y el jardin</p>
+            <a href="#" class="btn">Crea tu cuenta </a>
+        </div>
+    </section>
+
+    <section class="columnas" id="Plantas">
+        <div class="col-content">
+            <div data-aos="zoom-in-up" class="row">
+                <div class="row-img">
+                    <img src="img/orquidea.jpg" alt="orquidea">
+                </div>
+                <h4>Plantas mas buscadas</h4>
+            </div>
+
+            <div data-aos="zoom-in-left" class="row">
+                <div class="row-img">
+                    <img src="img/pala.jpg" alt="pala">
+                </div>
+                <h4>Herramientas ideales para el jardin</h4>
+            </div>
+
+            <div data-aos="flip-up" class="row">
+                <div class="row-img">
+                    <img src="img/tierra.jpg" alt="tierra">
+                </div>
+                <h4>La mejor tierra que fortalece a tus Plantas</h4>
+            </div>
+        </div>
+    </section>
+
+    <section class="aviso" id="cursos">
+        <div data-aos="flip-left" class="aviso-img">
+            <img src="img/cursos.jpg" alt="cursos">
+        </div>
+        <div class="aviso-text">
+            <h5> Unete a los cursos de jardineria </h5>
+            <h2> Son totalmente gratis y sin limites </h2>
+            <p> Interactua con expertos y ayuda a cuidar tus plantas</p>
+            <a href="#" class="btn">Entra ya</a>
+        </div>
+    </section>
+
+    <section class="contacto-section" id="contacto">
+        <div class="contacto-info">
+            <h5>Contacto</h5>
+            <h2>¿Hablamos?</h2>
+            <p>¿Tienes algun problema en tu compra? Comunicate con nosotros y te responderemos pronto.</p>
+            <div class="contacto-datos">
+                <p><i class='bx bx-envelope'></i> rosiegarden@gmail.com</p>
+                <p><i class='bx bx-map'></i> Acayucan, Veracruz, México</p>
+            </div>
+        </div>
+
+        <form id="formContacto" class="form-contacto" novalidate>
+            <div class="form-grupo">
+                <label for="nombre">Nombre</label>
+                <input type="text" id="nombre" name="nombre" placeholder="Tu nombre completo">
+                <span class="error-msg" id="error-nombre"></span>
+            </div>
+            <div class="form-grupo">
+                <label for="correo">Correo electrónico</label>
+                <input type="email" id="correo" name="correo" placeholder="tucorreo@ejemplo.com">
+                <span class="error-msg" id="error-correo"></span>
+            </div>
+            <div class="form-grupo">
+                <label for="mensaje">Mensaje</label>
+                <textarea id="mensaje" name="mensaje" rows="5" placeholder="Escribe tu mensaje aquí..."></textarea>
+                <span class="error-msg" id="error-mensaje"></span>
+            </div>
+            <button type="submit" class="btn btn-enviar">Enviar</button>
+            <p id="form-status"></p>
+        </form>
+    </section>
+
+    <div class="categorias">
+    <div class="swiper">
+  <!-- Additional required wrapper -->
+  <div class="swiper-wrapper">
+    <!-- Slides -->
+    <div class ="swiper-slide">
+        <article class="categoria-plantas">
+            <img class="categoria-plantas-imagen" src="img/plantitas.jpg">
+    <div class="categoria-plantas-content">
+    <h3>Plantas</h3>
+    <p> Aqui encontraras tus plantas favoritas</p>
+    <a href="" class="categoria-plantas-link"> Estan aqui</a>
+    </div>
+    </article>
+    </div>
+
+   <div class ="swiper-slide">
+        <article class="categoria-plantas">
+            <img class="categoria-plantas-imagen" src="img/herramientas.jpg">
+    <div class="categoria-plantas-content">
+    <h3>Herramientas</h3>
+    <p>Si lo puedes imaginar, lo puedes hacer</p>
+    <a href="" class="categoria-plantas-link">compra a tu compañera de ayuda</a>
+    </div>
+    </article>
+    </div>
+
+     <div class ="swiper-slide">
+        <article class="categoria-plantas">
+            <img class="categoria-plantas-imagen" src="img/tierrita.jpg">
+    <div class="categoria-plantas-content">
+    <h3>Tierra</h3>
+    <p>Pongamos verde al mundo</p>
+    <a href="" class="categoria-plantas-link">Tus mejores aliados para poner bonita a tus plantas</a>
+    </div>
+    </article>
+</div>
+
+  </div>
+  <!-- If we need pagination -->
+  <div class="swiper-pagination"></div>
+
+  <!-- If we need navigation buttons -->
+  <div class="swiper-button-prev"></div>
+  <div class="swiper-button-next"></div>
+
+  <!-- If we need scrollbar -->
+  <div class="swiper-scrollbar"></div>
+</div>
+    </section>
+
+    <script src="https://unpkg.com/typed.js@3.0.0/dist/typed.umd.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="js/script.js"></script>
+    <script>
+        AOS.init();
+    </script>
+</body>
+
+</html>
