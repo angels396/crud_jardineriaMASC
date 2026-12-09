@@ -4,9 +4,10 @@
 <head>
     <meta charset="UTF-8">
     <title>Jardineria: Quien planta un jardin, planta su felicidad</title>
+    {% load static %}
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="estilos.css">
-    <link rel="stylesheet" href="boxicons.min.css">
+    <link rel="stylesheet" href="{% static 'contactos/estilos.css' %}">
+    <link rel="stylesheet" href="{% static 'contactos/boxicons.min.css' %}">
     <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css">
 </head>
@@ -41,21 +42,21 @@
         <div class="col-content">
             <div data-aos="zoom-in-up" class="row">
                 <div class="row-img">
-                    <img src="img/orquidea.jpg" alt="orquidea">
+                    <img src="{% static 'contactos/img/orquidea.jpg'" alt="orquidea' %}" >
                 </div>
                 <h4>Plantas mas buscadas</h4>
             </div>
 
             <div data-aos="zoom-in-left" class="row">
                 <div class="row-img">
-                    <img src="img/pala.jpg" alt="pala">
+                    <img src="{% static 'contactos/img/pala.jpg' %}" alt="pala">
                 </div>
                 <h4>Herramientas ideales para el jardin</h4>
             </div>
 
             <div data-aos="flip-up" class="row">
                 <div class="row-img">
-                    <img src="img/tierra.jpg" alt="tierra">
+                    <img src="{% static 'contactos/img/tierra.jpg' %}" alt="tierra">
                 </div>
                 <h4>La mejor tierra que fortalece a tus Plantas</h4>
             </div>
@@ -64,7 +65,7 @@
 
     <section class="aviso" id="cursos">
         <div data-aos="flip-left" class="aviso-img">
-            <img src="img/cursos.jpg" alt="cursos">
+            <img src="{% static 'contactos/img/cursos.jpg' %}" alt="cursos">
         </div>
         <div class="aviso-text">
             <h5> Unete a los cursos de jardineria </h5>
@@ -113,7 +114,7 @@
     <!-- Slides -->
     <div class ="swiper-slide">
         <article class="categoria-plantas">
-            <img class="categoria-plantas-imagen" src="img/plantitas.jpg">
+            <img class="categoria-plantas-imagen" src="{% static 'contactos/img/plantitas.jpg' %}">
     <div class="categoria-plantas-content">
     <h3>Plantas</h3>
     <p> Aqui encontraras tus plantas favoritas</p>
@@ -124,7 +125,7 @@
 
    <div class ="swiper-slide">
         <article class="categoria-plantas">
-            <img class="categoria-plantas-imagen" src="img/herramientas.jpg">
+            <img class="categoria-plantas-imagen" src="{% static 'contactos/img/herramientas.jpg' %}">
     <div class="categoria-plantas-content">
     <h3>Herramientas</h3>
     <p>Si lo puedes imaginar, lo puedes hacer</p>
@@ -135,7 +136,7 @@
 
      <div class ="swiper-slide">
         <article class="categoria-plantas">
-            <img class="categoria-plantas-imagen" src="img/tierrita.jpg">
+            <img class="categoria-plantas-imagen" src="{% static 'contactos/img/tierrita.jpg' %}">
     <div class="categoria-plantas-content">
     <h3>Tierra</h3>
     <p>Pongamos verde al mundo</p>
@@ -156,11 +157,12 @@
   <div class="swiper-scrollbar"></div>
 </div>
     </section>
-
+    
+</body>
     <script src="https://unpkg.com/typed.js@3.0.0/dist/typed.umd.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
     <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
-    <script src="js/script.js"></script>
+    <script src="{% static 'contactos/js/script.js' %}"></script>
     <script>
         AOS.init();
     </script>

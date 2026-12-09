@@ -1,0 +1,365 @@
+*{
+    box-sizing: border-box;
+}
+
+@font-face {
+    font-family: 'ballet' ;
+    src: url(fonts/ballet_24pt_regular.ttf);
+    font-style: normal;
+    font-weight: bold;
+}
+
+@font-face {
+    font-family: 'ballet';
+    src: url(fonts/ballet_28pt_regular.ttf);
+    font-style: normal;
+    font-weight: 300;
+}
+
+body{
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+header{
+    position: fixed;
+    top: 0;
+    right: 0;
+    z-index: 100;
+    background: transparent;
+    padding: 30px 15px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    transition: .50s ease all;
+}
+
+header.sticky{
+    padding: 8px 15%;
+    backdrop-filter: blur(35px);
+}
+
+nav{
+    background-color: aquamarine;
+    padding: 18px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo{
+    color:black;
+    font-size: 24px;
+    text-decoration: none;
+}
+
+.menu {
+    display: flex;
+    gap: 30px;
+}
+
+.menu a {
+    color:rgb(237, 134, 212);
+    text-decoration: none;
+    font-size: 18px;
+    padding: 20px;
+    margin: 15px 20px;
+}
+
+.menu a:hover {
+    color: rgb(203, 16, 16);
+    border-bottom: 1px solid rgb( 48, 202, 37);
+    border-top: 1px dashed rgb(48, 202, 37);
+}
+
+.menu2{
+    display: flex;
+    align-items: center;
+}
+
+#menu-icon {
+    font-size: 30px;
+    color: #d1d5db;
+    cursor: pointer;
+    display: flex;
+    z-index: 1001;
+}
+
+section {
+    padding : 70px 15% 60px;
+    /*
+    padding: 70px; aplica a los 4 lados
+    padding: 70px 15%; aplica 70px arriba y abajo, 15% a los lados
+    */
+}
+
+.hero {
+    width: 100%;
+    height: 100vh;
+
+
+    /*background: #555;*/
+   background: linear-gradient(to left,
+    #8929ad,
+    #436aac,
+    #43b7b8
+    );
+    /*background: url(img/imagen\ jardin.jpg);*/
+   background: linear-gradient(to left,
+    rgba(137,41,73,0.7),
+    rgba(67,106,172,0.7),
+    rgba(67,183,184,0.7)
+    ), url(img/imagen_jardin.jpg);
+    background-size: cover;
+    background-position: center;
+
+ display: flex;    /* al no indicar la direccion, por defecto es horizontal */
+justify-content: flex-start;/* alinea el eje principal */
+align-items: center; /*alinea el eje transversal*/
+}
+
+.hero-text h1 {
+    font-family: 'ballet';
+    font-weight: bold;
+    font-size: 5rem;
+}
+
+.hero-text p {
+    font-family: 'ballet';
+    font-weight: 300;
+    font-size: 1.5rem;
+}
+
+.hero-text h5 {
+    font-family: 'ballet';
+    font-weight: 300;
+    font-size: 18px;
+    text-transform: uppercase;
+    letter-spacing: 6px;
+}
+
+.btn {
+    display:inline-block;
+    padding: 15px 40px;
+    background: #8929ad;
+    color: white;
+    border: 2px solid transparent;
+    font-size: 15px;
+    transition: .50s ease all;
+
+}
+
+.btn:hover {
+    background: transparent;
+    color: #8929ad;
+    border: 2px solid #8929ad;
+    transform: translateX(10px);
+}
+
+.col-content {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 3rem;
+    align-items: center;
+    text-align: center;
+}
+
+.row-img {
+    width: 200px;
+    height: 200px;
+    overflow: hidden;
+    margin: 0 auto;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+.row-img img{
+width: 100%;
+height: 100%;
+object-fit: cover;
+transition: 0.7s ease transform;
+}
+
+.row-img img:hover{
+    transform: scale(1.2);
+}
+
+
+.col-content h4 {
+    font-size: 17px;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+.col-content h4:hover {
+    color:#8929ad;
+}
+
+.aviso {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    align-items: center;
+    gap: 9rem;
+}
+
+.aviso-img img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
+.aviso-text h5{
+    font-size: 22px;
+    font-weight: 600;
+    color:#8929ad;
+    text-transform: uppercase;
+    letter-spacing: 6px;
+    margin-bottom: 20px;
+}
+
+.aviso-text h2 {
+    font-size: 18px;
+    line-height: 30px;
+    color:#6b7280;
+    margin-bottom: 35px;
+
+}
+
+.aviso-img img{
+width: 100%;
+transition: 0.7s ease transform;
+}
+
+.aviso-img img:hover{
+    transform: scale(1.2);
+}
+
+.swiper {
+  width: 600px;
+  height: 300px;
+}
+
+@media (max-width: 960px) {
+    #menu-icon {
+        display: block;
+    }
+
+    .menu {
+        position: absolute;
+        display: flex;
+        flex-direction: column;
+        background: #000;
+        width: 100%;
+        height: 100vh;
+        top: 0;
+        bottom: 0;
+        right: 0;
+        left: 100%;
+        padding: 40px 60px;
+    }
+
+    .menu a {
+        font-size: 2.2rem;
+    }
+
+    .menu.open {
+        left: 0;
+    }
+
+    section {
+        padding: 7px 5%;
+    }
+
+    header.sticky {
+        padding: 7px 5%;
+    }
+
+    .aviso {
+        grid-template-columns: 1fr;
+        gap: 3rem;
+    }
+}
+
+.contacto-section {
+  max-width: 600px;
+  margin: 60px auto;
+  padding: 0 16px;
+}
+
+.form-contacto {
+  margin-top: 32px;
+  padding: 24px;
+  background: #fdf2f8;
+  border-radius: 12px;
+}
+
+.form-grupo {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 16px;
+}
+
+.form-grupo label {
+  font-weight: bold;
+  margin-bottom: 6px;
+}
+
+.form-grupo input,
+.form-grupo textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #d9a6c9;
+  border-radius: 6px;
+  box-sizing: border-box;
+  font-family: inherit;
+}
+
+.btn-enviar {
+  width: 100%;
+  padding: 12px;
+  background: #8e24aa;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.categoria-plantas {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 20px;
+    border: 0px solid #1f2937;
+    border-radius: 16px;
+    overflow: hidden;
+    height: 100%;
+}
+
+.categoria-plantas-imagen {
+    width: 300px;
+    height: 250px;
+    flex-shrink: 0;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.categoria-plantas-content {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+    flex: 1;
+    min-width: 0;
+}
+
+.categoria-plantas-content a{
+    text-decoration: none;
+    color: #8929ad;
+}
+
+.swiper {
+    width: 60%;
+    height: 300px;
+    overflow: hidden;
+}
