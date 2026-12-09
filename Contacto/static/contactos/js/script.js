@@ -5,10 +5,10 @@ window.addEventListener('scroll', function () {
 });
 
 const imagenes = [
-    'img/planta1.jpg' ,
-    'img/planta2.jpg' ,
-    'img/planta3.jpg' ,
-    'img/planta4.jpg' 
+    STATIC_URL + 'img/planta1.jpg' ,
+    STATIC_URL + 'img/planta2.jpg' ,
+    STATIC_URL + 'img/planta3.jpg' ,
+    STATIC_URL + 'img/planta4.jpg' 
 ]
 
 const heroSection = document.querySelector('.hero');
